@@ -1,0 +1,87 @@
+
+.header {
+    background: linear-gradient(to bottom right, rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url(../images/hero/hero1.jpg) center center no-repeat;
+    background-size: cover;
+}
+
+.xl-text {
+    font-size: 60px !important;
+}
+.navbar {
+    transition: all 0.5s ease-in-out;
+    -webkit-transition: all 0.5s ease-in-out;
+    -moz-transition: all 0.5s ease-in-out;
+    -ms-transition: all 0.5s ease-in-out;
+    -o-transition: all 0.5s ease-in-out;
+}
+.navbar-sticky {
+    opacity: 0.9;
+}
+
+
+// About Company
+.about-company .image-container{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(../images/hero/hero1.jpg)
+    center center no-repeat;
+    background-size: cover;
+    height: 300px;
+}
+
+
+
+
+
+@media (max-width:992px){
+    .xl-text {
+    font-size: 40px !important;
+}
+.hero {
+    padding-top: 25px !important;
+    padding-bottom: 0px !important;
+}
+.IT-support {
+    padding-top:45px !important;
+    padding-bottom: 45px !important;
+}
+
+.IT-support .text-container h1{
+    font-size:30px ;
+    padding-top:5px;
+    padding-bottom:5px;
+}
+.IT-support .card a{
+    font-size: 1rem !important;
+}
+
+
+}
+
+
+@media (max-width:576px){
+     .xl-text {
+    font-size: 28px !important;
+    text-align: center;
+}
+.hero p {
+        text-align: center;
+}
+.hero a {
+    display: flex;
+    justify-content: center;
+}
+//.IT-support .card
+
+.IT-support .card{
+   width: 90% !important;
+   margin-left: 5%;
+}
+
+}
+
+
+
+
+
+
+
